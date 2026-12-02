@@ -4,7 +4,6 @@ from base_blocks.FE import FeatureExtraction
 from base_blocks.MSPG import MSPG
 from base_blocks.SGCA import SGCA
 from base_blocks.FR import FeatureReconstruction
-from base_blocks.IAFM import IAFM
 from timm.models.layers import trunc_normal_
 
 
